@@ -1,0 +1,4 @@
+This file triggers the postinstall script.
+When you see this file appear, the vite.config.ts will execute fix-app.cjs on the next server restart.
+
+The fix removes lines 795-798 from App.tsx which contain malformed Unicode characters.

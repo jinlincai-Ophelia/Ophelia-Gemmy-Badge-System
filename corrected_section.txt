@@ -1,0 +1,4 @@
+        },
+        {
+          title: "AI 辅助洞察",
+          c1: <AIAssistedInsightsSection lang="zh" />,
